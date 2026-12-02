@@ -1,96 +1,83 @@
-# Repository bootstrap and documentation adoption
+# Repository bootstrap and documentation
 
-Status: architecture-only initial documentation; production bootstrap and
-managed Docs Protocol admission are pending. The owner selected this repository
-boundary on 2026-12-02. Do not infer a qualified library or service from this
-checkpoint.
+Status: architecture and research documentation only. The owner selected this
+repository boundary on 2026-12-02. Documentation tooling does not qualify a
+production library, service, renderer, or deployment.
 
-## Canonical routes
+## Portable documentation workflow
 
-- [Organization admission](https://github.com/agent-teams-ai/.github/blob/main/docs/repository-admission.md#new-repository-bootstrap)
-- [Docs admission contract](https://github.com/agent-teams-ai/.github/blob/main/docs/repository-admission.md#admission-contract)
-- [Cohort registry](https://github.com/agent-teams-ai/.github/blob/main/governance/docs-qualified-cohorts.json)
-- [Central Docs policy](https://github.com/agent-teams-ai/.github/blob/main/governance/docs-protocol-policy-v2.json)
-- [Engineering Quality Standard](https://github.com/agent-teams-ai/.github/blob/main/docs/engineering-quality-standard.md)
-- [Immutable FMS v1.1](https://github.com/agent-teams-ai/.github/blob/main/docs/architecture/feature-module-standard/v1.1.md)
-- [Get Modular consumer guidance](https://github.com/agent-teams-ai/get-modular/blob/main/docs/guides/consumer-quickstart.md)
-- [Foundation consumer adoption](https://github.com/agent-teams-ai/engineering-foundation/blob/main/docs/development/consumer-adoption.md)
+Use the repository-local portable Docs Protocol. Ordinary documentation changes
+need no managed cohort, per-repository central admission, or coordinated upgrade
+of another repository. The exact released package is pinned to
+`@agent-teams/docs-protocol@0.7.1`; the native pnpm lock records its dependency
+integrity. No managed adapter or organization policy mirror is installed.
 
-Reference implementations: [Sync Foundation](https://github.com/agent-teams-ai/sync-foundation/blob/main/BOOTSTRAP.md)
-for independent reusable library admission; [Identity](https://github.com/agent-teams-ai/identity/blob/main/BOOTSTRAP.md)
-for owner-local source/contract boundaries. Read their current status; do not
-copy old pins or unrelated backend dependencies into a frontend library.
+The [catalog](docs/README.md), `docs.config.yaml`, owner catalog, metadata schema
+and templates in `.docs-protocol/` describe this repository's documents. The
+[authoring route](.agents/skills/docs-authoring/SKILL.md) defines discovery,
+preview, digest-bound creation, manual index linking, context and validation.
+Existing architecture proposals keep their original decision status.
 
-## Docs Protocol admission — current observation (2026-12-02)
+Use Node `24.22.3` or a newer supported 24.x patch, or Node `26.12.1` or a newer
+supported 26.x patch, with `pnpm@11.25.0`. `.node-version` pins the CI runtime.
+Install the exact dependencies without lifecycle scripts, then run the checks:
 
-This is an intended organization-owned Docs consumer. No managed consumer
-profile, package install, lockfile, trusted caller, qualification or required
-check has been installed. Central admission remains pending. At the observed
-central registry revision, the sole RECOMMENDED cohort is
-`docs-2026-10-03-stable31` (Docs 0.6.2, adapter 0.3.2, Foundation 1.7.2).
-The newer qualified generation-3 cohort
-`docs-2026-11-29-orchestrator-v6` (Docs 0.7.0, adapter 0.9.0,
-Foundation 4.2.1) is not RECOMMENDED and has an exact canary repository
-allowlist that does not contain `agent-teams-frontend`. Qualification of another
-repository does not admit this one. Do not install an old or unqualified
-cohort merely to mark bootstrap complete. Refresh the registry, live
-workflow/source binding and policy compatibility before selection. This
-observation is not an authoritative version pin or a release decision.
+```sh
+pnpm install --frozen-lockfile --ignore-scripts --engine-strict
+pnpm check
+pnpm docs:info -- --json
+pnpm docs:find -- --text "Frontend" --json
+pnpm docs:context -- --max-documents 5 --json
+```
 
-The exact new-consumer onboarding is tracked in [Central #515](https://github.com/agent-teams-ai/.github/issues/515). The 0.6.2 recommended cohort workflow blob differs from current Central main; the newer 0.7.0 cohort matches the current workflow but is not eligible for this repository. See the existing generation-2 compatibility issue [#477](https://github.com/agent-teams-ai/.github/issues/477). No install or central admission is claimed.
+New documents use a preview and its exact returned plan digest:
 
-Follow the existing owner route:
-1. Classify/register the exact repository ID as a pending Docs consumer
-   through Central's existing admission workflow. Select an eligible current
-   recommended compatible cohort; newer qualification alone is insufficient.
-2. Review exact packages, native runtime/manager, registry integrity and
-   approved reusable workflow revision; create strict owner/type/path schema,
-   templates and reachability rules for this repository's actual documents.
-3. Install exact cohort packages development-only with scripts disabled;
-   retain a genuine generated native lock. Use published integration check,
-   plan, reviewed digest-bound apply and post-apply check. Never copy
-   another repository's managed state, qualification receipts or caller pin.
-4. Use the resulting Docs authoring route for indexing, search/context,
-   safe create/edit and validation; wire the fixed `pnpm docs:protocol:check`
-   command and actual positive/negative profile fixtures and inputless
-   trusted caller. Verify the genuine consumer and central checks.
-5. Record default-branch exact-head evidence, bind admission and install/read
-   back the real required check through the owner-controlled route. Until then
-   keep status pending; do not silently report documentation as qualified.
+```sh
+pnpm docs:new -- --type study --id research.topic --title "Topic" --owner frontend/maintainers --summary "Scope of this study." --dry-run --json
+pnpm docs:new -- --type study --id research.topic --title "Topic" --owner frontend/maintainers --summary "Scope of this study." --apply --expect sha256:PLAN_DIGEST_FROM_DRY_RUN --json
+```
 
-If policy promotion or the current trusted source is not ready, retain this
-documentation-only state and route the dependency to Central/Engineering
-Foundation instead of introducing a second Docs engine or bypass.
+Replace the example ID, title, summary and digest with the reviewed values. If
+creation returns `manual-required`, add its exact `markdownLink` to the returned
+`indexPath`, then run `pnpm check`. Keep existing document identities and
+semantic ownership; creating a document does not accept its proposal.
 
-## Portable-first Docs direction — owner-delegated simplification (2026-12-02)
+The `Documentation` workflow checks the actual catalog on pull requests and
+main. Its portable E2E scenario also discovers existing material, previews and
+creates a disposable document, checks the index link, and proves that invalid
+metadata is rejected. It does not modify checked-in documentation during tests.
+Hosted CI and local execution are separate evidence; inspect the current exact
+commit's results before calling an installation complete. This check does not
+claim Windows mutation support, production admission, or managed qualification.
 
-Use the existing [portable Docs Protocol community workflow](https://github.com/agent-teams-ai/engineering-foundation/blob/main/docs/reference/open-source-docs-protocol.md)
-for independent authoring preparation. [Engineering Research](https://github.com/agent-teams-ai/engineering-research)
-already uses portable tooling with ordinary repository checks while managed
-classification remains pending. The portable package and managed adapter are
-separate under [ADR-0043](https://github.com/agent-teams-ai/engineering-foundation/blob/main/docs/decisions/0043-new-only-portable-documentation-package-boundary.md).
+## Managed organizational mode
 
-The [simplified onboarding and version-admission plan](https://github.com/agent-teams-ai/.github/issues/515#issuecomment-7353696008)
-prefers exact artifact-qualified portable tooling and independently executed
-local profiles/checks. It does not require a managed cohort to prepare ordinary
-portable authoring. The existing community guide qualifies 0.6.2; 0.7.1 is a
-candidate whose exact portable artifact and runtime must be qualified before
-use. No floating versions, guessed lockfiles or copied managed receipts.
+Managed admission is a separate integration for consumers that need centralized
+policy enforcement and specific admission evidence. It is not a dependency of
+this portable authoring workflow. Existing mandatory checks in other consumers
+stay authoritative until their owners qualify a replacement.
 
-Existing managed admission and required checks remain authoritative until a
-reviewed successor is accepted. Portable use does not claim managed or
-production admission. Actual native install, configuration, qualification
-and enforcement are still pending at this checkpoint.
+Use the existing [portable package guide](https://github.com/agent-teams-ai/engineering-foundation/blob/main/docs/reference/open-source-docs-protocol.md)
+and [package-boundary ADR](https://github.com/agent-teams-ai/engineering-foundation/blob/main/docs/decisions/0043-new-only-portable-documentation-package-boundary.md).
+[Central #515](https://github.com/agent-teams-ai/.github/issues/515) tracks the
+portable-first onboarding and independent version-adoption direction. A future
+managed integration follows the [central admission contract](https://github.com/agent-teams-ai/.github/blob/main/docs/repository-admission.md#admission-contract)
+with its own exact artifact, trusted-source and owner-local evidence; do not
+copy another consumer's receipts or infer admission from a published version.
 
 ## First production admission
 
 Select a real bounded first capability, its public contract and independent
 fixture consumers, then the exact compatible FMS/CMS/Engineering Foundation
-profile, toolchain and native package-manager lock using the organization
-admission route. TypeScript JavaScript-runtime source follows the current
-organization strict TypeScript 7+ policy. No placeholder packages or
-ceremonial architecture layers; no blanket install of the backend catalog.
-Separate public independently consumed contracts from implementations at the
-actual public boundary. Build/pack/install, conformance, native renderer or
-client-target evidence as appropriate, complete quality checks, owner identity
-and required CI are separate evidence from documentation initialization.
+profile, toolchain and native package-manager lock using the
+[organization admission route](https://github.com/agent-teams-ai/.github/blob/main/docs/repository-admission.md#new-repository-bootstrap).
+Follow the [Engineering Quality Standard](https://github.com/agent-teams-ai/.github/blob/main/docs/engineering-quality-standard.md),
+[immutable FMS v1.1](https://github.com/agent-teams-ai/.github/blob/main/docs/architecture/feature-module-standard/v1.1.md),
+and applicable [Get Modular consumer guidance](https://github.com/agent-teams-ai/get-modular/blob/main/docs/guides/consumer-quickstart.md).
+
+TypeScript source follows the current strict TypeScript 7+ policy. Select
+packages only for the real capability; preserve independently consumed public
+contracts and implementation boundaries. Build, pack, install, conformance,
+applicable client or renderer evidence, owner identity and required CI remain
+separate from documentation initialization. No production implementation or
+new supported deployment profile is admitted by this setup.

@@ -26,5 +26,9 @@ and [ecosystem vision](https://github.com/agent-teams-ai/.github/blob/main/docs/
 - Compare alternatives with complexity, reliability, confidence /10 and
   scoped handwritten LOC, critique twice, qualify actual artifacts and
   renderer profiles before selecting production dependencies.
-- Follow BOOTSTRAP before production or Docs admission. No empty packages,
+- Follow BOOTSTRAP for portable documentation and separate production admission. No empty packages,
   fake qualification, copied dependency pins or new unrelated service.
+
+<!-- agent-teams-docs:route/v1 begin -->
+Use [.agents/skills/docs-authoring/SKILL.md](.agents/skills/docs-authoring/SKILL.md) for documentation.
+<!-- agent-teams-docs:route/v1 end -->
