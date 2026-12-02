@@ -19,7 +19,7 @@ preview, digest-bound creation, manual index linking, context and validation.
 Existing architecture proposals keep their original decision status.
 
 Use Node `24.22.3` or a newer supported 24.x patch, or Node `26.12.1` or a newer
-supported 26.x patch, with `pnpm@11.25.0`. `.node-version` pins the CI runtime.
+supported 26.x patch, with `pnpm@11.28.10`. `.node-version` pins the CI runtime.
 Install the exact dependencies without lifecycle scripts, then run the checks:
 
 ```sh
