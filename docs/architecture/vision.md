@@ -1,3 +1,11 @@
+---
+id: architecture.vision
+type: architecture
+status: proposed
+owner: "frontend/maintainers"
+summary: Open product frontend ownership and client qualification.
+---
+
 # Agent Teams Frontend architecture
 
 Owner-selected product frontend boundary, 2026-12-02. It is one open

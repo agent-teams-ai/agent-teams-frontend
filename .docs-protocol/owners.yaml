@@ -1,0 +1,4 @@
+version: 1
+owners:
+  "frontend/maintainers":
+    kind: documentation

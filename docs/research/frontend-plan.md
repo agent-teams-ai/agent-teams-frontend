@@ -1,3 +1,11 @@
+---
+id: research.frontend-plan
+type: study
+status: proposed
+owner: "frontend/maintainers"
+summary: Research questions and qualification plan for Agent Teams Frontend.
+---
+
 # Frontend research and qualification
 
 Status: planned; owner-selected repository split, no selected technology

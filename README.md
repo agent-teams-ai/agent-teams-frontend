@@ -37,6 +37,8 @@ Native UX and privilege boundaries remain target-specific where needed.
 
 ## Start here
 
+- [Documentation catalog](docs/README.md)
+
 - [Architecture and ownership](docs/architecture/vision.md)
 - [Research and qualification plan](docs/research/frontend-plan.md)
 - [Repository bootstrap and Docs Protocol](BOOTSTRAP.md)
