@@ -59,7 +59,8 @@ remains proposed; linking it selects neither a renderer nor a protocol.
 
 Use the existing [LMU author and management plan](https://github.com/agent-teams-ai/live-module-updates/blob/main/docs/plans/competitive-extension-implementation-plan.md)
 and [EF delivery owner](https://github.com/agent-teams-ai/extension-foundation/blob/main/docs/architecture/plugin-delivery-plan.md).
-The bounded LMU Configure reference concerns a trusted built-in formatter and
+The [bounded LMU Configure packet](https://github.com/agent-teams-ai/live-module-updates/blob/ca341b2a2b559e745afb94353338323b76258d79/docs/plans/configure-authoring-reference-plan-2026-12-04.md)
+concerns a trusted built-in formatter and
 independent Node/Chromium TEST Hosts. It does not establish a shipped editor,
 arbitrary-source installation, a public UI SPI or product admission.
 
