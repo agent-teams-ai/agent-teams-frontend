@@ -146,5 +146,29 @@ capability admission and privilege boundaries; optional trusted components
 and isolated third-party views require distinct evidence. Do not invent
 an extension framework, arbitrary renderer or shared business state.
 
+Product customization uses Host-owned eligible surfaces and current owner
+contracts. A bounded authoring facade can discover supported capabilities,
+create an editable draft, check and preview the exact candidate, request the
+owner apply and project its outcome. Provenance, trust, granted effects and
+execution profile remain separate: AI or local source does not confer a trusted
+execution profile. Built-in configuration and external contributions may have
+different supported update modes. The [bounded research journey](../research/frontend-plan.md#live-customization-and-authoring-feasibility--2026-12-04)
+defines the early renderer discriminator without selecting a public SPI.
+
+Canonical data, dirty drafts, interaction state and outstanding commands keep
+their respective owners and lifetimes. A view remount cannot replay an unknown
+command or grant it new authority. Keep one existing Host recovery route usable
+outside the replaced surface, including after a failed startup. UI Foundation
+supplies neutral interaction mechanisms, never installation or recovery policy.
+
+For a persisted customization, its product owner retains only the origin,
+relevant base/contract identity and authored source/intent needed to explain and
+repair it, under an explicit retention policy. Host incompatibility preserves
+that work and offers a declared repair/fallback path. Manual repair is the first
+version; any later automatic repair produces a new candidate checked under
+current contracts and authority. This direction selects no storage service,
+global snapshot schema, renderer, universal SDK or plugin manager. The existing
+[target/session isolation rules](#settings-sessions-and-authority) still apply.
+
 The [research plan](../research/frontend-plan.md) holds unresolved choices;
 existing accepted backend and deployment decisions remain in force.
