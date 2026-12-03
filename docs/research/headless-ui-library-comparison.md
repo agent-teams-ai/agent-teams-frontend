@@ -38,7 +38,7 @@ The ratings are **engineering estimates, not a common benchmark**. Complexity 10
 | **Zag.js + Ark UI** | **8.0** | 7.5 | **8.5** | 5.0 | 8.0 | Shared machines and existing multi-framework wrappers; requires learning machine/part API and testing subtle cross-layer interactions. |
 | **Base UI** | 8.0 | **9.0** | 2.5 | **3.0** | 8.0 | Fast modern React-only assembly; multiple runtime copies/overlays need care. |
 | **React Aria Components** | **9.0** | 7.5 | 2.5 | 5.0 | 8.5 | Rich keyboard, collections, localization, accessibility discipline; React-specific patterns and sometimes heavier API. |
-| **Radix Primitives** | 8.5 | 8.5 | 2.5 | 3.5 | 8.5 | Mature React pattern with plentiful examples; the old app's experience is useful evidence, not a requirement to reuse it. |
+| **Radix Primitives** | 8.5 | 8.5 | 2.5 | 3.5 | 8.5 | Mature React pattern with plentiful public examples; prior internal adoption is **not** weighted as a selection advantage for the greenfield frontend. |
 | **Vercel UI SDK** | 6.5 | 7.0 (unproven) | **9.0 (design)** | 6.0 | 6.0 | Composable custom primitives, multiple adapters, agent-facing API; fast-moving beta and fresh correctness regressions. |
 
 Versions or releases **observed**, not new dependency recommendations: Zag `@zag-js/vanilla@1.49.0` (2026-11-22); Ark `@ark-ui/react@5.40.1` (2026-11-23); Base UI `v1.9.0` (2026-10-09); React Aria Components `v1.22.0` (2026-10-09); UI SDK `0.1.0-beta.24` (2026-12-03). Radix uses [its website changelog](https://www.radix-ui.com/primitives/docs/overview/releases) rather than GitHub Releases. Verify *actual package versions* anew before any production adoption.
@@ -62,7 +62,7 @@ These are **dated maintainers' GitHub issue states**, not independently run repr
 
 ### React ecosystem matters, without deciding the architecture
 
-[shadcn/ui switched new projects to Base UI by default in July 2026](https://ui.shadcn.com/docs/changelog/2026-07-base-ui-default), while continuing Radix support; [React Aria is also a first-class shadcn base](https://ui.shadcn.com/docs/changelog/2026-07-react-aria). That is credible evidence for fast authoring and multiple viable React bases, **not** a proof of better reliability or a reason to rewrite a working Radix codebase. shadcn's [migration notes](https://github.com/shadcn-ui/ui/blob/main/skills/shadcn/rules/base-vs-radix.md) document non-mechanical differences such as `asChild` vs `render`. A wrapper kit reduces surface churn; it does not preserve focus behavior, controlled-value contracts or source compatibility automatically.
+[shadcn/ui switched new projects to Base UI by default in July 2026](https://ui.shadcn.com/docs/changelog/2026-07-base-ui-default), while continuing Radix support; [React Aria is also a first-class shadcn base](https://ui.shadcn.com/docs/changelog/2026-07-react-aria). That is credible evidence for fast authoring and multiple viable React bases, **not** a proof of better reliability or a reason to select Radix (or any other candidate) from legacy familiarity. shadcn's [migration notes](https://github.com/shadcn-ui/ui/blob/main/skills/shadcn/rules/base-vs-radix.md) document non-mechanical differences such as `asChild` vs `render`. A wrapper kit reduces surface churn; it does not preserve focus behavior, controlled-value contracts or source compatibility automatically.
 
 ## How to choose for real product scenarios
 
