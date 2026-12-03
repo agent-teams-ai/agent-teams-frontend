@@ -101,6 +101,40 @@ settings/actions under stale authority or claim local offline edits applied
 without owner settlement. See [Management authority review](https://github.com/agent-teams-ai/agent-teams-management/blob/main/docs/architecture/authority-and-product-boundary.md)
 and [Orchestrator OD-012](https://github.com/agent-teams-ai/agent-teams-orchestrator/blob/main/docs/open-decisions/OD-012-identity-authorization-tenant-isolation.md).
 
+## Product integration and independent evolution
+
+The [cross-product convergence review](https://github.com/agent-teams-ai/agent-teams-management/blob/main/docs/architecture/vision.md#cross-product-architecture-convergence-review--2026-12-03)
+identifies an open Agent Teams product integration/distribution owner as the
+preferred candidate for shared product-specific lifecycle features and
+release assembly. Frontend remains the common product UI owner; it consumes
+the applicable public SDKs, never embeds project creation/preparation
+authority or private Platform business rules. A standalone Orchestrator SDK
+consumer is not required to deploy the entire Agent Teams product.
+
+Before promising independently upgraded clients, qualify capability discovery
+and compatibility through the existing owner SDK/target contracts: server
+and target incarnation, applicable profile/feature and supported API
+semantics. An older client can render an unsupported capability honestly;
+it cannot silently invoke a different target or invent a fallback policy.
+Keep current actor/target authorization and data disclosure with the actual
+backend feature. A transport reconnect, matching version label, or cached
+capability list is not permission continuity. Avoid a new global discovery
+service, mandatory GraphQL gateway or universal client state registry.
+
+Use existing scoped setting/receipt outcomes (desired, observed, applied,
+unavailable, denied, pending/unknown as applicable) and explicit owner
+recovery actions, not a single misleading readiness boolean. Reuse
+Sync Foundation only under each feature's qualified offline policy; distinguish
+an offline draft from an accepted server mutation. Close affected cached
+projections/subscriptions when target or authority changes. The supported
+compatibility window and release manifest belong to the product distribution
+and owner contracts; do not synchronize all library releases by default.
+
+The [joined first journey](https://github.com/agent-teams-ai/agent-teams-management/blob/main/docs/research/management-reuse-plan.md#joined-first-product-journey--2026-12-03)
+provides the integration acceptance sequence without expanding this repository's
+first research slice. No renderer, transport, new repository, release profile
+or production implementation is selected by this refinement.
+
 ## Extension and UI foundation
 
 Use [UI Foundation](https://github.com/agent-teams-ai/ui-foundation)
