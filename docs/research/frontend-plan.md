@@ -8,8 +8,8 @@ summary: Research questions and qualification plan for Agent Teams Frontend.
 
 # Frontend research and qualification
 
-Status: planned; owner-selected repository split, no selected technology
-or implementation. Research proceeds foundation-first. Coordinate with
+Status: proposed research with a private controlled Workspace experiment; no
+production implementation or selected renderer. Research proceeds foundation-first. Coordinate with
 [UI Foundation](https://github.com/agent-teams-ai/ui-foundation),
 [Management M3–M6](https://github.com/agent-teams-ai/agent-teams-management/blob/main/docs/research/management-reuse-plan.md)
 and existing SDK/LMU work rather than duplicate their research.
@@ -42,6 +42,12 @@ local-only preferences, scoped access revoke, target-switch isolation,
 unavailable hosted cloud for self-hosted, missing capability rendering,
 commercial UI absent from open build, accessibility, responsive/native
 interaction and plugin lifecycle within admitted scope.
+
+The [Workspace target isolation Web discriminator](workspace-target-isolation-web-discriminator.md)
+implements only the bounded controlled-source readback, scoped local draft and
+selection-lifetime portion in two independent Web Hosts. The same packed private
+artifact and explicit stale-event control supply client evidence; actual SDK,
+authority, product journey and native profile qualification remain required.
 
 No rollout, legacy Desktop migration, source implementation, private
 commercial dependency or new supported target is implied. Follow

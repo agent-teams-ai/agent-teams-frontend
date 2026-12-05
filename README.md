@@ -41,12 +41,13 @@ Native UX and privilege boundaries remain target-specific where needed.
 
 - [Architecture and ownership](docs/architecture/vision.md)
 - [Research and qualification plan](docs/research/frontend-plan.md)
+- [Private Workspace isolation experiment](docs/research/workspace-target-isolation-web-discriminator.md)
 - [Repository bootstrap and Docs Protocol](BOOTSTRAP.md)
 - [Agent instructions](AGENTS.md)
 - [Central ecosystem map](https://github.com/agent-teams-ai/.github/blob/main/docs/architecture/ecosystem-vision.md)
 
-**Status:** owner-selected repository boundary (2026-12-02), documentation
-initialization only. No production frontend, chosen renderer, license, published
+**Status:** owner-selected repository boundary (2026-12-02), documentation and a
+private controlled Workspace qualification experiment. No production frontend, chosen renderer, license, published
 package, supported native profile or repository admission is claimed. The
 legacy desktop frontend is a behavior/UX reference, not a source baseline or an
 instruction to migrate it. Existing CLI/SDK ownership remains unchanged.

@@ -1,6 +1,7 @@
 # Repository bootstrap and documentation
 
-Status: architecture and research documentation only. The owner selected this
+Status: architecture/research documentation and a private controlled Workspace
+qualification experiment. The owner selected this
 repository boundary on 2026-12-02. Documentation tooling does not qualify a
 production library, service, renderer, or deployment.
 
