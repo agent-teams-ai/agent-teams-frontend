@@ -1,0 +1,23 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@frontend-research/workspace-projection':
+        specifier: file:../../artifact.tgz
+        version: file:../../artifact.tgz
+
+packages:
+
+  '@frontend-research/workspace-projection@file:../../artifact.tgz':
+    resolution: {integrity: sha512-tn3fD+NpL+bH5turFME8UD3PZfXoExqbQ+ARXPn7BxQaCOFbUhLkDQu/vDFKgfC2Lwp5nB1wCtbtLjWcBcIS/A==, tarball: file:../../artifact.tgz}
+    version: 0.0.0
+
+snapshots:
+
+  '@frontend-research/workspace-projection@file:../../artifact.tgz': {}
