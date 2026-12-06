@@ -153,3 +153,9 @@ Use the existing [Frontend plan](frontend-plan.md), [UI Foundation qualification
 ## Decision status and follow-up
 
 **Selected now:** only the **research / fixture order** and dependency-boundary hypothesis. **Not selected:** React, Expo, Electron, Tauri, Zag/Ark, Base UI, A2UI/AG-UI, plugin UI ABI, a public UI Foundation export or production deployment. UI Foundation owns its neutral qualifying fixture; Frontend owns its first product feature and client/profile conformance; Extension Foundation/GM/LMU retain their corresponding decisions. No other repository's protocol, admission or accepted decision is changed by this study.
+
+## Paradev implementation reference (2026-12-02; advisory)
+
+[Central source-pinned research dossier](https://github.com/agent-teams-ai/engineering-research/blob/bac02d07ee3bce3a0b4b2efd318ce0510c9597e7/docs/competitors/competitor-watchlist.md#paradev-targeted-source-audit-2026-12-02) (PD-02–04, PD-08, PD-10–13, PD-17). Study the integrated desktop/Web/mobile agent journey, remote host reconnect, status/attention, worktree and diff/browser preview, and provider-specific chat UX. Compare the existing headless client and native-adapter seams. Preserve explicit installation/target scope, backend ownership and authorization; no universal renderer, legacy migration or new product scope is implied.
+
+Reference only: inspected source and documented claims, no executed competitor benchmark or adoption. Reconcile current owner evidence, existing contracts and counterexamples before considering a change; no new implementation is authorized by this link.
