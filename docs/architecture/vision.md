@@ -70,8 +70,9 @@ Reuse one Web implementation between SaaS and standalone, and compatible
 presentation in Desktop where renderer, accessibility and privilege
 boundaries qualify. Mobile should share owner SDKs, feature logic, action
 semantics, portable state and tokens; native layout/navigation/platform
-adapters can differ. No promise of identical rendering. No chosen frontend
-framework, BFF, state library, micro-frontend system or plugin renderer.
+adapters can differ. No promise of identical rendering. The shared UI base is
+[Tamagui through UI Foundation](https://github.com/agent-teams-ai/ui-foundation/blob/main/docs/decisions/0001-tamagui-as-the-single-ui-base.md).
+No chosen BFF, state library, micro-frontend system or plugin renderer.
 
 ## Settings, sessions and authority
 

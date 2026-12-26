@@ -19,8 +19,8 @@ record of the research, not the current direction.
 
 | Part | State |
 | --- | --- |
-| [`@agent-teams/ui-theme`](https://github.com/agent-teams-ai/ui-foundation/blob/main/packages/theme/README.md) | Built: color roles, validation, contrast check, DTCG conversion. Not on npm yet |
-| [`@agent-teams/ui-tamagui`](https://github.com/agent-teams-ai/ui-foundation/blob/main/packages/ui-tamagui/README.md) | Built: text field, dialog and button for web, Electron and Expo from one package. Not on npm yet |
+| [`@agent-teams/ui-theme`](https://github.com/agent-teams-ai/ui-foundation/blob/main/packages/theme/README.md) | Built and [on npm](https://www.npmjs.com/package/@agent-teams/ui-theme): color roles, validation, contrast check, DTCG conversion |
+| [`@agent-teams/ui-tamagui`](https://github.com/agent-teams-ai/ui-foundation/blob/main/packages/ui-tamagui/README.md) | Built and [on npm](https://www.npmjs.com/package/@agent-teams/ui-tamagui): text field, dialog and button for web, Electron and Expo from one package |
 | [`@agent-teams/electron-shell`](https://github.com/agent-teams-ai/ui-foundation/blob/main/packages/electron-shell/README.md) | Built and [on npm](https://www.npmjs.com/package/@agent-teams/electron-shell): local protocol, content policy, safe window |
 | [TypeScript frontend template](https://github.com/agent-teams-ai/typescript-frontend-template) | Uses all three in one Expo application for web and mobile, and in an Electron host |
 | Agent Teams product screens in this repository | Not started |
