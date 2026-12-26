@@ -3,10 +3,13 @@
 An isolated application, with one Expo UI for web, iOS and Android and a small
 Electron Host. It uses released UI Foundation packages. Its data, identities,
 title writes and operation receipts are controlled TEST fixtures, not a backend
-or authentication implementation. See the [owner integration gates](../../docs/research/workspace-pilot-and-owner-integration-gates.md).
+or authentication implementation. The exact UI pair is `ui-theme@0.2.0` and
+`ui-tamagui@0.2.0`, with the existing safe-area peer `5.11.1` and Electron shell
+`0.2.1`. The web Host installs theme CSS under its explicit
+`agent-teams-workspace-pilot-test` owner key. See the [owner integration gates](../../docs/research/workspace-pilot-and-owner-integration-gates.md).
 
 ```sh
-pnpm install --frozen-lockfile --ignore-scripts --config.engine-strict=true --strict-peer-dependencies
+pnpm install --frozen-lockfile --prefer-offline --ignore-scripts --config.engine-strict=true --strict-peer-dependencies
 pnpm check
 pnpm web
 pnpm exec playwright install chromium firefox webkit

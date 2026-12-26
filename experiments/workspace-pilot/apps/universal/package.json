@@ -10,7 +10,7 @@
     "export:native": "expo export --platform ios --platform android --output-dir dist/native --max-workers 2"
   },
   "dependencies": {
-    "@agent-teams/ui-tamagui": "0.1.1", "@agent-teams/ui-theme": "0.1.1",
+    "@agent-teams/ui-tamagui": "0.2.0", "@agent-teams/ui-theme": "0.2.0",
     "@expo/metro-runtime": "58.0.19", "@tamagui/config": "3.3.3",
     "expo": "58.1.5", "expo-constants": "58.0.16", "expo-linking": "58.0.18",
     "expo-router": "58.1.2", "expo-server": "58.1.2", "expo-status-bar": "58.0.6",

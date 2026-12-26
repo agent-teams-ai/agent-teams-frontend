@@ -9,5 +9,5 @@ allowBuilds:
   'electron@45.8.2': false
 minimumReleaseAgeExclude:
   - '@agent-teams/electron-shell@0.2.1'
-  - '@agent-teams/ui-tamagui@0.1.1'
-  - '@agent-teams/ui-theme@0.1.1'
+  - '@agent-teams/ui-tamagui@0.2.0'
+  - '@agent-teams/ui-theme@0.2.0'

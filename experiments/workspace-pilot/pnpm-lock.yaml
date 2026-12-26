@@ -40,11 +40,11 @@ importers:
   apps/universal:
     dependencies:
       '@agent-teams/ui-tamagui':
-        specifier: 0.1.1
-        version: 0.1.1(@agent-teams/ui-theme@0.1.1)(@tamagui/config@3.3.3(030b0f5801dded9b1f0943c859d6f071))(react-native@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(tamagui@3.3.3(0f24ac7806a4c11c6ddfb77936c91efe))
+        specifier: 0.2.0
+        version: 0.2.0(@agent-teams/ui-theme@0.2.0)(@tamagui/config@3.3.3(030b0f5801dded9b1f0943c859d6f071))(react-native-safe-area-context@5.11.1(react-native@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1))(react-native@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(tamagui@3.3.3(0f24ac7806a4c11c6ddfb77936c91efe))
       '@agent-teams/ui-theme':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.2.0
+        version: 0.2.0
       '@expo/metro-runtime':
         specifier: 58.0.19
         version: 58.0.19(@expo/log-box@58.0.16)(expo@58.1.5)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
@@ -120,20 +120,23 @@ packages:
     peerDependencies:
       electron: ^45.8.2
 
-  '@agent-teams/ui-tamagui@0.1.1':
-    resolution: {integrity: sha512-9XhSk+woOHk+sA/gXYy1aoYBGXUo2m/m+1i6GvIgWLSpewanrnveAX02UiXT67I9Xbv8UqKRMJflBqHSKDfyYg==}
+  '@agent-teams/ui-tamagui@0.2.0':
+    resolution: {integrity: sha512-tFwFVmzyIs65C/im2GXBzUOYL8BskcQhrHUW4UHvr6wqRc1FtfD+hylttIjuC4PDWP1UcCZClx5i7GBrh5U5DQ==}
     peerDependencies:
-      '@agent-teams/ui-theme': 0.1.1
+      '@agent-teams/ui-theme': 0.2.0
       '@tamagui/config': ~3.3.3
       react: ~19.3.0
       react-native: ~0.88.2
+      react-native-safe-area-context: ~5.11.1
       tamagui: ~3.3.3
     peerDependenciesMeta:
       react-native:
         optional: true
+      react-native-safe-area-context:
+        optional: true
 
-  '@agent-teams/ui-theme@0.1.1':
-    resolution: {integrity: sha512-JNuhSTTHAl4fJbdEaLyFr1dvhS1tljxBN6UaZe6AheEuX9oYzDLfoaf+a4O/ivTTFHw8FFOTxYQhIkyLOsQOyw==}
+  '@agent-teams/ui-theme@0.2.0':
+    resolution: {integrity: sha512-gKswGoH8zFtZ7qzuH4bCwClyxARNkxtqsn/euSbSuYRM4q5id1AJCmzsnfGwbk+CPvv8YtELmaFF95/UDYNxig==}
 
   '@babel/code-frame@7.29.20':
     resolution: {integrity: sha512-ftjFDL2cqMzvvK/x59SijatQjZM4E3T3bPdE7SyLerjEKvoVwQ6KZHGNqadPM75GWCIWNf6oH5HhF+0zP1bVIA==}
@@ -3508,16 +3511,17 @@ snapshots:
     dependencies:
       electron: 45.8.2(supports-color@8.1.1)
 
-  '@agent-teams/ui-tamagui@0.1.1(@agent-teams/ui-theme@0.1.1)(@tamagui/config@3.3.3(030b0f5801dded9b1f0943c859d6f071))(react-native@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(tamagui@3.3.3(0f24ac7806a4c11c6ddfb77936c91efe))':
+  '@agent-teams/ui-tamagui@0.2.0(@agent-teams/ui-theme@0.2.0)(@tamagui/config@3.3.3(030b0f5801dded9b1f0943c859d6f071))(react-native-safe-area-context@5.11.1(react-native@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1))(react-native@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(tamagui@3.3.3(0f24ac7806a4c11c6ddfb77936c91efe))':
     dependencies:
-      '@agent-teams/ui-theme': 0.1.1
+      '@agent-teams/ui-theme': 0.2.0
       '@tamagui/config': 3.3.3(030b0f5801dded9b1f0943c859d6f071)
       react: 19.3.1
       tamagui: 3.3.3(0f24ac7806a4c11c6ddfb77936c91efe)
     optionalDependencies:
       react-native: 0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1)
+      react-native-safe-area-context: 5.11.1(react-native@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
 
-  '@agent-teams/ui-theme@0.1.1': {}
+  '@agent-teams/ui-theme@0.2.0': {}
 
   '@babel/code-frame@7.29.20':
     dependencies:

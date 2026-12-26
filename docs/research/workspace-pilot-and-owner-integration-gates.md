@@ -43,7 +43,7 @@ invented HTTP endpoint. Pending work is not satisfied by another mock server.
 ## Architecture and ownership
 
 - UI Foundation owns the installed controls, theme roles and Electron policy
-  mechanism. This consumer pins `ui-theme` and `ui-tamagui` together at `0.1.1`,
+  mechanism. This consumer pins `ui-theme` and `ui-tamagui` together at `0.2.0`,
   and `electron-shell` at `0.2.1`. The lockfile owns resolved versions and integrity.
 - Frontend owns the narrow selection lifetime, draft partition, route focus,
   renderer state, explicit target confirmation and restart decision. Portable
@@ -94,9 +94,9 @@ bundling, not touch, reader, suspend/resume or release-build behavior.
 | Read-only product API | Pending exact owner SDK, authorized TEST server and current session/scope. Exercise loading, error, empty and revoked responses through that adapter. |
 | Reversible real edit | Pending owner revision and operation/outcome contract. Prove unknown-write reconciliation against the original owner and rollback with compatible stored data. |
 | Desktop connected session | TEST startup/confirmation/restart policy only. Product must join real session custody, pending-operation reconciliation and final packaged cold launch. |
-| Independent upgrade | Exact released pair and frozen consumer lock retained here. A lagging consumer and next candidate archives remain UI Foundation's independent proof; a changed client rolls back source, lock and assets together. |
+| Independent upgrade | This TEST client upgrades the exact released UI pair from `0.1.1` to `0.2.0` with a new frozen lock and repeated renderer checks. UI Foundation retains separate lagging-consumer and candidate-archive evidence. Roll back source, lock and assets together; independent production client/server upgrades remain pending owner contracts. |
 | Web | Controlled TEST browser qualification only. Authenticated deep links, real server failures, logout, two authorized principals and deployment rollback remain pending. |
-| Desktop release | Development TEST host only. Signed/notarized package, OS launch, upgrade and supported Windows/Linux/macOS release profiles remain pending. |
+| Desktop release | Development TEST policy checks and a private unsigned macOS arm64 `.app` cold launch with basic Workspace TEST pass. Signed/notarized distribution, installation/upgrade and supported Windows/Linux/macOS release profiles remain pending. |
 | iOS/Android | Bundle exports only. Native release builds, physical devices, resume after revocation, real IME, VoiceOver/TalkBack and process-death recovery remain pending. |
 | Performance | Mac neutral stand and representative product Workspace budgets must be retained separately before product adoption. |
 
@@ -105,9 +105,10 @@ The new CI workflow qualifies only the isolated TEST consumer. Source commit,
 lock digest, actual packages, artifact, target, device and outstanding owner gates
 must be attached to each future rollout record; a green TEST job is not that record.
 
-### Local TEST observations, 2026-12-26
+### Retained 0.1.1 TEST baseline, 2026-12-26
 
-macOS arm64, Node 26.15.1, pnpm 11.29.1, uncommitted implementation:
+macOS arm64, Node 26.15.1, pnpm 11.29.1, implementation retained in commit
+[`99e6da8c7fe1266df4c0d035ff512aaa9b7f6978`](https://github.com/agent-teams-ai/agent-teams-frontend/commit/99e6da8c7fe1266df4c0d035ff512aaa9b7f6978):
 
 - Frozen dependencies resolve to the released `0.1.1` UI pair and Electron shell
   `0.2.1`. Lock SHA-256 is
@@ -131,3 +132,48 @@ uses Expo Router's focus cleanup, rather than assuming a route unmount. The
 Electron startup uses an async start function; awaiting `app.whenReady()` at the
 ESM entry's top level stalled startup and was corrected before the policy run.
 These are TEST integration corrections, not changes to the shared UI packages.
+
+
+### 0.2.0 TEST migration, 2026-12-26
+
+The delta from the retained `99e6da8` baseline upgrades both exact UI pins to
+`0.2.0` from npm and adds the explicit `agent-teams-workspace-pilot-test` CSS
+owner key required by the new styles API. The existing safe-area peer remains
+`5.11.1`; Electron shell remains `0.2.1`. No TEST session or target policy changes.
+UI Foundation source is
+[`9cd9d3fd56d3dba35b9aed167d94f15c5f51667f`](https://github.com/agent-teams-ai/ui-foundation/commit/9cd9d3fd56d3dba35b9aed167d94f15c5f51667f), published by
+[run 51973075157](https://github.com/agent-teams-ai/ui-foundation/actions/runs/51973075157).
+
+On the same macOS arm64, Node 26.15.1 and pnpm 11.29.1 profile:
+
+- The final frozen strict-peer installation passes with only the exact `0.2.0`
+  UI pair admitted by the release-age exceptions. The temporary `0.1.1`
+  exceptions used to refresh the previous lock are absent. Lock SHA-256 is
+  `8b34e8a6e13c8dfbcb4bc37406e3a680715fbb360f8fd1b6e2f8e123bdb91e91`.
+- Both npm SHA-512 integrities match the retained main-build archives and the
+  consumer lock. All 12 theme and 52 Tamagui package files in the actual
+  installation match those archives byte for byte.
+- `pnpm check` passes all eight regression tests and the portable, renderer and
+  desktop typing boundaries. Web export and the same nine browser scenarios
+  pass in Chromium, Firefox and WebKit without page errors. The four Electron
+  target-policy scenarios pass on 45.8.2.
+- `pnpm native` exports both Hermes bundles, iOS
+  `entry-891ca05230889bb99c99efb7e2f8fc3b.hbc` and Android
+  `entry-a107fc394e4724763f50063a30abcee7.hbc`. No emulator or physical device ran.
+- A private unsigned macOS arm64 `.app` was assembled in isolated scratch using
+  the existing `@electron/packager@20.3.1` CLI. Cold launch verifies
+  `app.isPackaged`, an isolated TEST profile, Workspace readiness, a reversible
+  fixture title edit and a second cold launch that clears a process-local draft.
+  Both processes close normally without page errors. The packaged `app.asar`
+  SHA-256 is `eea6ff6035ca8e350b7a775f5b6e31a70ddef25f029092210a93c5fc4aab706d`.
+  No signing, notarization or installed release support is claimed.
+
+Reproduce the consumer checks from `experiments/workspace-pilot` using the
+[README commands](../../experiments/workspace-pilot/README.md). Run
+`node tests/artifacts.ts` afterwards to retain bundle and lock digests alongside
+browser and desktop witnesses in ignored `.qualification/`. The
+[Workspace pilot TEST workflow](../../.github/workflows/workspace-pilot.yml)
+runs the same consumer checks and uploads `workspace-pilot-test-evidence`;
+its Linux run does not reproduce the local macOS `.app` observation above.
+This is an updated TEST consumer, not a real Workspace API integration. All
+pending owner and production gates above remain open.
