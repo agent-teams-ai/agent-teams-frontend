@@ -1,0 +1,21 @@
+{
+  "name": "agent-teams-workspace-pilot-test",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.29.1",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit && pnpm --dir apps/universal typecheck && pnpm --dir apps/desktop build",
+    "test": "node --test tests/session.test.ts tests/target.test.ts",
+    "web": "pnpm --dir apps/universal export:web",
+    "native": "pnpm --dir apps/universal export:native",
+    "test:web": "node tests/web.ts",
+    "test:desktop": "node tests/desktop.ts",
+    "check": "pnpm typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "playwright": "1.66.1",
+    "typescript": "7.1.2"
+  }
+}

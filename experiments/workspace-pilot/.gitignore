@@ -1,0 +1,5 @@
+node_modules/
+apps/*/dist/
+apps/universal/.expo/
+apps/universal/expo-env.d.ts
+.qualification/

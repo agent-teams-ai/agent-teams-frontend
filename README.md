@@ -42,6 +42,7 @@ Native UX and privilege boundaries remain target-specific where needed.
 - [Architecture and ownership](docs/architecture/vision.md)
 - [Research and qualification plan](docs/research/frontend-plan.md)
 - [Private Workspace isolation experiment](docs/research/workspace-target-isolation-web-discriminator.md)
+- [Workspace pilot TEST and integration gates](docs/research/workspace-pilot-and-owner-integration-gates.md)
 - [Repository bootstrap and Docs Protocol](BOOTSTRAP.md)
 - [Agent instructions](AGENTS.md)
 - [Central ecosystem map](https://github.com/agent-teams-ai/.github/blob/main/docs/architecture/ecosystem-vision.md)

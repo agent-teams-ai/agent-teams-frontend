@@ -1,0 +1,22 @@
+{
+  "name": "@frontend-pilot-test/universal",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "expo-router/entry",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "export:web": "expo export --platform web --output-dir dist/web --max-workers 2",
+    "export:native": "expo export --platform ios --platform android --output-dir dist/native --max-workers 2"
+  },
+  "dependencies": {
+    "@agent-teams/ui-tamagui": "0.1.1", "@agent-teams/ui-theme": "0.1.1",
+    "@expo/metro-runtime": "58.0.19", "@tamagui/config": "3.3.3",
+    "expo": "58.1.5", "expo-constants": "58.0.16", "expo-linking": "58.0.18",
+    "expo-router": "58.1.2", "expo-server": "58.1.2", "expo-status-bar": "58.0.6",
+    "expo-system-ui": "58.0.7", "react": "19.3.1", "react-dom": "19.3.1",
+    "react-native": "0.88.2", "react-native-safe-area-context": "5.11.1",
+    "react-native-screens": "4.31.0", "react-native-web": "0.21.4", "tamagui": "3.3.3"
+  },
+  "devDependencies": { "@react-native/metro-config": "0.88.2", "@types/react": "19.3.4", "typescript": "7.1.2" }
+}
