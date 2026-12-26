@@ -10,6 +10,10 @@ summary: Evidence-based comparison of Zag.js/Ark UI, Radix, Base UI, React Aria 
 
 **Reviewed:** 2026-12-03. **Status:** research proposal; not an accepted ADR, dependency pin, renderer selection or implementation qualification.
 
+**Superseded on 2026-12-25:** the owner selected one shared Tamagui library for web, desktop and
+mobile instead of Zag.js and Ark UI, see [what is decided and built](cross-platform-headless-architecture.md#decided-since-the-review-2026-12-26). The comparison
+below stays as a dated record.
+
 ## Decision in one paragraph
 
 **First qualification candidate: Zag.js + Ark UI for reusable web interaction primitives, owned by [UI Foundation](https://github.com/agent-teams-ai/ui-foundation), with a React web adapter as a *candidate* first product host.** Keep design tokens, public semantic actions, product behavior and client state outside the UI component library. Do **not** copy the legacy Radix dependency graph into the new frontend. **Base UI** is the strongest pragmatic alternative if same-task agent-built React UI is faster/safer; **React Aria** is the accessibility/complex-collections reference; **Vercel UI SDK** merits an explicit experimental lane for custom cross-framework behavior, not production-wide adoption on reputation alone. Existing decisions in [frontend architecture](../architecture/vision.md) and [UI Foundation research](https://github.com/agent-teams-ai/ui-foundation/blob/main/docs/research/ui-foundation-plan.md) remain authoritative.
