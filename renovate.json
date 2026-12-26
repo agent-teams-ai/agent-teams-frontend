@@ -1,0 +1,11 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["local>agent-teams-ai/.github:renovate-config"],
+  "packageRules": [
+    {
+      "description": "Experiments are history. Their pinned versions belong to the recorded results.",
+      "matchFileNames": ["experiments/**"],
+      "enabled": false
+    }
+  ]
+}
