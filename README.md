@@ -47,7 +47,8 @@ Native UX and privilege boundaries remain target-specific where needed.
 - [Central ecosystem map](https://github.com/agent-teams-ai/.github/blob/main/docs/architecture/ecosystem-vision.md)
 
 **Status:** owner-selected repository boundary (2026-12-02), documentation and a
-private controlled Workspace qualification experiment. No production frontend, chosen renderer, license, published
+private controlled Workspace qualification experiment. The [shared UI library is selected and built](docs/research/cross-platform-headless-architecture.md#decided-since-the-review-2026-12-26)
+in UI Foundation. This repository has no production frontend, license, published
 package, supported native profile or repository admission is claimed. The
 legacy desktop frontend is a behavior/UX reference, not a source baseline or an
 instruction to migrate it. Existing CLI/SDK ownership remains unchanged.

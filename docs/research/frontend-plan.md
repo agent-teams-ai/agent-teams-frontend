@@ -9,7 +9,8 @@ summary: Research questions and qualification plan for Agent Teams Frontend.
 # Frontend research and qualification
 
 Status: proposed research with a private controlled Workspace experiment; no
-production implementation or selected renderer. Research proceeds foundation-first. Coordinate with
+production implementation. The shared UI stack is selected, see
+[what is decided and built](cross-platform-headless-architecture.md#decided-since-the-review-2026-12-26). Research proceeds foundation-first. Coordinate with
 [UI Foundation](https://github.com/agent-teams-ai/ui-foundation),
 [Management M3–M6](https://github.com/agent-teams-ai/agent-teams-management/blob/main/docs/research/management-reuse-plan.md)
 and existing SDK/LMU work rather than duplicate their research.
@@ -116,6 +117,8 @@ new persistence owner or chosen UI framework is introduced by this plan.
 
 
 ## Source-pinned headless UI candidate audit — 2026-12-04
+
+**Superseded on 2026-12-25** by one shared Tamagui library, see [what is decided and built](cross-platform-headless-architecture.md#decided-since-the-review-2026-12-26). This audit stays as a dated record, its next steps are closed.
 
 **Status: advisory P0 research, not a framework selection or package adoption.** Sources were inspected at the exact commits below on 2026-12-04. Versions are package manifests at those commits, not a promise that the package is compatible with our current renderer/toolchain. No candidate was installed, benchmarked, or executed in Agent Teams in this audit.
 
