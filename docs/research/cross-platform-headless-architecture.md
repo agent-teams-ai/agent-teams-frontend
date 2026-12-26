@@ -30,10 +30,11 @@ record of the research, not the current direction.
 - **Decisions:** [Tamagui as the single UI base](https://github.com/agent-teams-ai/ui-foundation/blob/main/docs/decisions/0001-tamagui-as-the-single-ui-base.md),
   [packages and layers](https://github.com/agent-teams-ai/ui-foundation/blob/main/docs/decisions/0002-ui-packages-layers-and-plugin-boundary.md) and the
   [template stack](https://github.com/agent-teams-ai/typescript-frontend-template/blob/main/docs/decisions/0003-frontend-stack-and-template-scope.md).
-- **Condition for this product:** lists, trees, panels and embedded editors are not proven on
-  Tamagui. The [dense screen measurement](https://github.com/agent-teams-ai/ui-foundation/blob/main/docs/architecture/ui-packages-plan.md#dense-screen-measurement)
-  is required before Agent Teams Frontend moves to the library. An element that is too slow gets a
-  DOM web part inside the same library, not a second library.
+- **Condition for this product:** the [dense screen measurement](https://github.com/agent-teams-ai/ui-foundation/blob/main/docs/architecture/ui-packages-plan.md#dense-screen-measurement)
+  ran on a Linux server on 2026-12-25. Table rows stay on Tamagui for now, and opening the whole
+  screen in web was over the limit. Repeat it on a Mac before Agent Teams Frontend moves to the
+  library, and measure again in the real application. An element that is too slow gets a DOM web
+  part inside the same library, not a second library.
 - **Not checked yet:** see the [open risks](https://github.com/agent-teams-ai/ui-foundation/blob/main/docs/architecture/ui-packages-plan.md#open-risks) of the library.
 
 ## Short recommendation
